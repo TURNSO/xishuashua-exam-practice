@@ -1,0 +1,34 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.xishuashua.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.xishuashua.app'
+        minSdk 26
+        targetSdk 35
+        versionCode 4
+        versionName '1.2.0'
+    }
+
+    buildTypes {
+        release { minifyEnabled false; proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro' }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+
+dependencies {
+    // Kotlin 1.8 merged the JDK 7/8 classes into stdlib. Keep the legacy
+    // compatibility artifacts at the same version to avoid duplicate classes.
+    implementation platform('org.jetbrains.kotlin:kotlin-bom:1.8.22')
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'androidx.webkit:webkit:1.12.1'
+}
+
+// Always package the current bank and web code when building in Android Studio.
+def syncWebAssets = tasks.register('syncWebAssets', Copy) {
+    from(rootProject.file('../public'))
+    into(layout.projectDirectory.dir('src/main/assets'))
+}
+tasks.named('preBuild').configure { dependsOn(syncWebAssets) }

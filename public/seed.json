@@ -1,0 +1,130 @@
+{
+  "id": "demo",
+  "name": "习刷刷使用示例 · TURNSO",
+  "filename": "TURNSO 原创示例题库",
+  "createdAt": "2026-12-04",
+  "questions": [
+    {
+      "id": "demo-1",
+      "stem": "哪个做法更有利于保护账户？",
+      "options": [
+        "多个网站共用密码",
+        "启用双重验证",
+        "把密码贴在屏幕上",
+        "分享验证码"
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "chapter": "马克思主义导论",
+      "raw": "",
+      "issues": [],
+      "sourceIndex": 1,
+      "explanation": "双重验证可以在密码之外增加一道验证。"
+    },
+    {
+      "id": "demo-2",
+      "stem": "定期备份学习数据的主要作用是？",
+      "options": [
+        "增加屏幕亮度",
+        "在设备丢失或误删后恢复数据",
+        "加快网络连接",
+        "替代所有安全设置"
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "single",
+      "chapter": "马克思主义导论",
+      "raw": "",
+      "issues": [],
+      "sourceIndex": 2,
+      "explanation": "独立备份可以降低设备故障或误删导致的数据损失。"
+    },
+    {
+      "id": "demo-3",
+      "stem": "哪些操作有助于有效复习？",
+      "options": [
+        "隔一段时间回顾",
+        "记录并理解错题",
+        "只看分数",
+        "用自己的话解释概念"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "type": "multiple",
+      "chapter": "马克思主义导论",
+      "raw": "",
+      "issues": [],
+      "sourceIndex": 3,
+      "explanation": "间隔复习、纠错与主动解释都有助于检查理解。"
+    },
+    {
+      "id": "demo-4",
+      "stem": "分享开源项目时，应当保留哪些内容？",
+      "options": [
+        "适用的许可文件",
+        "作者署名",
+        "自己的 API Key",
+        "第三方组件的许可声明"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "type": "multiple",
+      "chapter": "马克思主义导论",
+      "raw": "",
+      "issues": [],
+      "sourceIndex": 4,
+      "explanation": "应保留适用的许可与署名；私人 API Key 不应公开。"
+    },
+    {
+      "id": "demo-5",
+      "stem": "AI 给出的答案仍可能需要人工核对。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "A"
+      ],
+      "type": "judge",
+      "chapter": "马克思主义导论",
+      "raw": "",
+      "issues": [],
+      "sourceIndex": 5,
+      "explanation": "AI 输出可能有误，应结合原始资料验证。"
+    },
+    {
+      "id": "demo-6",
+      "stem": "将私人 API Key 放进公开仓库有利于保护账户。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "B"
+      ],
+      "type": "judge",
+      "chapter": "马克思主义导论",
+      "raw": "",
+      "issues": [],
+      "sourceIndex": 6,
+      "explanation": "公开密钥可能被他人使用，应避免提交到仓库。"
+    }
+  ],
+  "report": {
+    "parsed": 6,
+    "ready": 6,
+    "review": 0,
+    "duplicates": 0,
+    "rejected": 0
+  },
+  "rejected": []
+}

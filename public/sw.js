@@ -1,0 +1,5 @@
+// Copyright (C) 2026 TURNSO. SPDX-License-Identifier: GPL-3.0-only
+const CACHE='xishuashua-v4-ai-knowledge';
+self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(c=>c.addAll(['/','/style.css','/refresh.css','/study-scope.mjs','/ai-request.mjs','/ai-workflows.mjs','/learning-tools.mjs','/app.js','/parser.mjs','/json-import.mjs','/jszip.min.js','/seed.json','/builtin-banks.json','/LICENSE.txt','/NOTICE.txt','/icon.svg'])));self.skipWaiting();});
+self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',event=>{if(event.request.method!=='GET'||new URL(event.request.url).pathname.startsWith('/api/'))return;event.respondWith(fetch(event.request).then(response=>{if(response.ok){const copy=response.clone();caches.open(CACHE).then(c=>c.put(event.request,copy));}return response;}).catch(()=>caches.match(event.request)));});

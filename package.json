@@ -1,0 +1,16 @@
+{
+  "name": "xishuashua",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "TURNSO",
+  "license": "GPL-3.0-only",
+  "description": "习刷刷：本地优先的刷题、知识点解析与 AI 学习工具"
+}
