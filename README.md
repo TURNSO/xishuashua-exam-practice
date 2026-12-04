@@ -1,4 +1,4 @@
-# 习刷刷 · Xishuashua
+# 习刷刷 · Xishuashua — 期末复习刷题与 AI 题库工具
 
 **TURNSO 开发 · GPL-3.0 开源 · 本地优先的刷题与 AI 学习工具**
 
@@ -27,8 +27,8 @@ AI 识别把正文分段发送给用户配置的模型，提取成同一套题�
 需要 Node.js 20 或更新版本。应用无需安装生产依赖，也不依赖在线 CDN。
 
 ```sh
-git clone https://github.com/TURNSO/xishuashua.git
-cd xishuashua
+git clone https://github.com/TURNSO/xishuashua-exam-practice.git
+cd xishuashua-exam-practice
 npm start
 ```
 

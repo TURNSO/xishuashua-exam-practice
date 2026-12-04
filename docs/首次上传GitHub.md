@@ -1,6 +1,6 @@
 # 第一次上传 GitHub
 
-项目署名为 **TURNSO**，仓库名 **xishuashua**，开源协议 **GPL-3.0-only**。README、LICENSE、NOTICE 和第三方声明已准备好。
+项目署名为 **TURNSO**，仓库名 **xishuashua-exam-practice**，开源协议 **GPL-3.0-only**。README、LICENSE、NOTICE 和第三方声明已准备好。
 
 ## 首次登录
 
@@ -12,7 +12,7 @@
 
 ```powershell
 git status
-gh repo create TURNSO/xishuashua --public --source . --remote origin --push --description "习刷刷：本地优先的刷题、AI题库识别与知识点出题工具，由 TURNSO 开发，GPL-3.0"
+gh repo create TURNSO/xishuashua-exam-practice --public --source . --remote origin --push --description "习刷刷：本地优先的刷题、AI题库识别与知识点出题工具，由 TURNSO 开发，GPL-3.0"
 ```
 
 以上命令只应用于已经初始化、提交、且确认属于你的发布目录。如果同名仓库已存在，先查看仓库内容，再决定是克隆现有仓库更新还是改名，不要强制覆盖。
@@ -20,7 +20,7 @@ gh repo create TURNSO/xishuashua --public --source . --remote origin --push --de
 ## 不用命令行的方法
 
 1. 登录 GitHub，在右上角选择 New repository。
-2. Owner 选择自己的账号，Repository name 填 `xishuashua`，选择 Public。
+2. Owner 选择自己的账号，Repository name 填 `xishuashua-exam-practice`，选择 Public。
 3. 不要重复勾选生成 README、.gitignore 或 License，因为项目已经包含这些文件。
 4. 创建后可用 GitHub Desktop 的 Add local repository 加入发布目录，再 Publish/Push。
 

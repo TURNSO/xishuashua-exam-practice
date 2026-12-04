@@ -12,5 +12,10 @@
   },
   "author": "TURNSO",
   "license": "GPL-3.0-only",
-  "description": "习刷刷：本地优先的刷题、知识点解析与 AI 学习工具"
+  "description": "习刷刷：本地优先的刷题、知识点解析与 AI 学习工具",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TURNSO/xishuashua-exam-practice.git"
+  },
+  "homepage": "https://github.com/TURNSO/xishuashua-exam-practice"
 }
